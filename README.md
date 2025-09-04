@@ -1,5 +1,7 @@
 # homework----personal-portfolio-Sortingsin
+
 Portfolio:
+
 1. Header (Consistent Across Pages)
 Clean design with minimal distractions.
 Name or logo prominently displayed.
