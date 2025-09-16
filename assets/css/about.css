@@ -8,6 +8,8 @@ body {
     grid-template-rows: 0.3fr 2.4fr 0.3fr;
     gap: 0px 0px;
     grid-auto-flow: row;
+    max-width: 1200px;
+    margin: 0 auto;
 }
 
 .background { 
@@ -57,14 +59,12 @@ body {
     grid-area: 2 / 2 / 3 / 3;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
-    grid-template-rows: 1fr 1fr 1fr;
-    gap: 25px 25px;
-    grid-auto-flow: row;
+    grid-template-rows: auto auto auto;
+    gap: 20px 20px;
     grid-template-areas:
         "picUno picUno textUno"
         "textDos picDos picDos"
         "picTres picTres textTres";
-    grid-area: 2 / 2 / 3 / 3; 
 }
 
 .picUno { 
@@ -72,8 +72,7 @@ body {
 }
 .picUno img {
     grid-area: picUno; 
-    height: 400px;
-    width: 700px;
+    width: 100%;
 }
 .textUno { 
     grid-area: textUno; 
@@ -85,8 +84,7 @@ body {
 
 .picDos img {
     grid-area: picDos; 
-    height: 400px;
-    width: 700px;
+    width: 100%;
 }
 .textDos { 
     grid-area: textDos; 
@@ -97,8 +95,7 @@ body {
 }
 .picTres img {
     grid-area: picTres;
-    height: 400px;
-    width: 700px;
+    width: 100%;
 }
 .textTres { 
     grid-area: textTres; 
