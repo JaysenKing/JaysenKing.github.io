@@ -1,0 +1,47 @@
+.container {  display: grid;
+    grid-template-columns: 0.6fr 1.8fr 0.6fr;
+    grid-template-rows: 0.3fr 2.4fr 0.3fr;
+    gap: 0px 0px;
+    grid-auto-flow: row;
+}
+
+.background { grid-area: 1 / 1 / 4 / 4; }
+
+.nav {  display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 0px 0px;
+    grid-auto-flow: row;
+    justify-self: center;
+    align-self: start;
+    grid-area: 1 / 2 / 2 / 3;
+}
+
+.leftGutter { grid-area: 1 / 1 / 4 / 2; }
+
+.rightGutter { grid-area: 1 / 3 / 4 / 4; }
+
+.body {  display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 0px 0px;
+    grid-auto-flow: row;
+    grid-template-areas:
+        "picUno picUno textUno"
+        "textDos picDos picDos"
+        "picTres picTres textTres";
+    grid-area: 2 / 2 / 3 / 3;
+}
+
+.picUno { grid-area: picUno; }
+
+.textUno { grid-area: textUno; }
+
+.picDos { grid-area: picDos; }
+
+.textDos { grid-area: textDos; }
+
+.picTres { grid-area: picTres; }
+
+.textTres { grid-area: textTres; }
+
+.footer { grid-area: 3 / 2 / 4 / 3; }
