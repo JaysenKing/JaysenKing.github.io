@@ -23,7 +23,8 @@ body {
     min-height: 100vh;
 }
 
-.static-navbar { grid-area: 1 / 2 / 2 / 3; 
+.static-navbar { 
+    grid-area: 1 / 2 / 2 / 3; 
     position: sticky;
     top: 0; 
     width: 100%;
