@@ -3,33 +3,28 @@ body {
     padding: 0;
     background-color: slategrey;
 }
-.container {  display: grid;
+.container {  
+    display: grid;
     grid-template-columns: 0.6fr 1.8fr 0.6fr;
     grid-template-rows: 0.3fr 2.4fr 0.3fr;
     gap: 0px 0px;
     grid-auto-flow: row;
-    max-width: 1200px;
-    margin: 0 auto;
 }
 
 .background { 
     grid-area: 1 / 1 / 4 / 4;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: center;
-    background-color: slategray;
-    background-size: cover;
-    min-height: 100vh;
 }
 
 .static-navbar { 
-    grid-area: 1 / 2 / 2 / 3; 
     position: sticky;
-    top: 0; 
-    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 0px 0px;
+    grid-auto-flow: row;
+    justify-self: center;
+    align-self: start;
+    grid-area: 1 / 2 / 2 / 3;
     color: rgb(250, 250, 250);
-    z-index: 1000; 
 }
 .static-navbar ul {
     display: flex;
