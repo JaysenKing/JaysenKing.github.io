@@ -11,7 +11,7 @@ Keep it sticky for easy access when scrolling.
 2. Hero Section (First Impression)
 A professional headshot or stylized avatar.
 A brief, impactful tagline (e.g., "Full-Stack Developer | React, Node.js, Python").
-Call-to-Action (CTA):
+ :
 "Download Resume" button.
 "View My Projects" link.
 3. About Section (Show Personality & Skills)
