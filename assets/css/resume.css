@@ -2,6 +2,7 @@ body {
     margin: 0;
     padding: 0;
     background-color: slategrey;
+    overflow: hidden;
 }
 .container {  display: grid;
     grid-template-columns: 0.6fr 1.8fr 0.6fr;
@@ -46,23 +47,8 @@ body {
 }
 
 .body {  
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
-    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
-    gap: 0px 0px;
-    grid-auto-flow: row;
-    grid-template-areas:
-    "left1 left1 resume1 resume1 resume1 resume1 resume1 resume1 right1 right1"
-    "left1 left1 resume1 resume1 resume1 resume1 resume1 resume1 right1 right1"
-    "left1 left1 resume1 resume1 resume1 resume1 resume1 resume1 right1 right1"
-    "left1 left1 resume1 resume1 resume1 resume1 resume1 resume1 right1 right1"
-    "left1 left1 resume1 resume1 resume1 resume1 resume1 resume1 right1 right1"
-    "left1 left1 resume1 resume1 resume1 resume1 resume1 resume1 right1 right1"
-    "left1 left1 resume1 resume1 resume1 resume1 resume1 resume1 right1 right1"
-    "left1 left1 resume1 resume1 resume1 resume1 resume1 resume1 right1 right1"
-    "left1 left1 textBox1 textBox1 textBox1 textBox1 textBox1 textBox1 right1 right1"
-    "left1 left1 textBox1 textBox1 textBox1 textBox1 textBox1 textBox1 right1 right1";
-    grid-area: 2 / 2 / 3 / 3;
+    display: flex;
+    flex-direction: column;
 }
 .left1 { 
     grid-area: left1; 
@@ -72,21 +58,46 @@ body {
     grid-area: right1; 
 }
 
+.textBox1 { 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 0.5;
+}
+
+h1 {
+    font-size: 2em;
+    margin: 5px;
+    padding: 0;
+} 
 .resume1 { 
-    grid-area: resume1; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1; 
 }
 
 .resume1 img {
-    grid-area: resume1;
-    width: 100%;
-    align-items: top;
+    max-height: 70vh;
+    width: auto;
+    object-fit: contain;
 }
 
-.textBox1 { 
-    grid-area: textBox1; 
-}
+
 
 .footer { 
     grid-area: 3 / 2 / 4 / 3; 
 }
+@media screen and (max-width: 768px) {
+    .featured-text {
+        position: static;
+        width: 90%;
+        margin: 20px 10px;
+        text-align: center;
+    }
 
+    .featured-text p {
+        word-wrap: break-word;
+    }
+    
+}

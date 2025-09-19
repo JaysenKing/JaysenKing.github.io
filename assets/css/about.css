@@ -67,7 +67,6 @@ body {
     grid-area: picUno; 
 }
 .picUno img {
-    grid-area: picUno; 
     width: 100%;
 }
 .textUno { 
@@ -78,8 +77,7 @@ body {
     grid-area: picDos; 
 }
 
-.picDos img {
-    grid-area: picDos; 
+.picDos img { 
     width: 100%;
 }
 .textDos { 
@@ -90,7 +88,6 @@ body {
     grid-area: picTres;
 }
 .picTres img {
-    grid-area: picTres;
     width: 100%;
 }
 .textTres { 
